@@ -1,0 +1,722 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-default.css">
+
+  <link rel="stylesheet" href="/assets/css/just-the-docs-head-nav.css" id="jtd-head-nav-stylesheet">
+
+  <style id="jtd-nav-activation">
+  
+
+    .site-nav > ul.nav-list:first-child > li > a,
+    
+    .site-nav > ul.nav-list:first-child > li > ul > li:not(:nth-child(1)) > a,
+    .site-nav > ul.nav-list:first-child > li > ul > li > ul > li a {
+      background-image: none;
+    }
+
+    .site-nav > ul.nav-list:not(:first-child) a,
+    .site-nav li.external a {
+      background-image: none;
+    }
+
+    .site-nav > ul.nav-list:first-child > li:nth-child(1) > ul > li:nth-child(1) > a {
+      font-weight: 600;
+      text-decoration: none;
+    }.site-nav > ul.nav-list:first-child > li:nth-child(1) > button svg,
+    .site-nav > ul.nav-list:first-child > li:nth-child(1) > ul > li:nth-child(1) > button svg {
+      transform: rotate(-90deg);
+    }.site-nav > ul.nav-list:first-child > li.nav-list-item:nth-child(1) > ul.nav-list,
+    .site-nav > ul.nav-list:first-child > li.nav-list-item:nth-child(1) > ul.nav-list > li.nav-list-item:nth-child(1) > ul.nav-list {
+      display: block;
+    }
+  </style>
+
+  
+
+  
+    <script src="/assets/js/vendor/lunr.min.js"></script>
+    <script src="/assets/js/vendor/lunr.stemmer.support.min.js"></script>
+    <script src="/assets/js/vendor/lunr.es.min.js"></script>
+    <script src="/assets/js/vendor/lunr.multi.min.js"></script>
+  
+
+  <script src="/assets/js/just-the-docs.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  
+
+  <link rel="icon" href="/assets/images/favicon.png" type="image/x-icon">
+
+
+
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>ACC navigator | Sener BimTools Docs</title>
+<meta name="generator" content="Jekyll v3.9.5" />
+<meta property="og:title" content="ACC navigator" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="The command opens Revit cloud models and automatically handles known warnings that may appear during opening. To find a model, use the Autodesk Docs tree, search loaded data, favorites, or the history of visited folders and opened models." />
+<meta property="og:description" content="The command opens Revit cloud models and automatically handles known warnings that may appear during opening. To find a model, use the Autodesk Docs tree, search loaded data, favorites, or the history of visited folders and opened models." />
+<link rel="canonical" href="https://snrbim.github.io/docs/acc-navigator/" />
+<meta property="og:url" content="https://snrbim.github.io/docs/acc-navigator/" />
+<meta property="og:site_name" content="Sener BimTools Docs" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="ACC navigator" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"The command opens Revit cloud models and automatically handles known warnings that may appear during opening. To find a model, use the Autodesk Docs tree, search loaded data, favorites, or the history of visited folders and opened models.","headline":"ACC navigator","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://snrbim.github.io/assets/images/logo.png"}},"url":"https://snrbim.github.io/docs/acc-navigator/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  <link rel="stylesheet" href="/assets/css/commands.css">
+<link rel="stylesheet" href="/assets/css/image-compare.css">
+<style>html:not([data-authenticated]) body > :not(#auth-gate) { display: none !important; }</style>
+<link rel="stylesheet" href="/assets/css/auth.css">
+<script src="/assets/js/site-stats.js" defer></script>
+<script src="/assets/js/auth.js" defer></script>
+
+
+</head>
+
+<body>
+  <a class="skip-to-main" href="#main-content">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="svg-link" viewBox="0 0 24 24">
+  <title>Link</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-link">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+  </svg>
+</symbol>
+
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+  <title>Menu</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</symbol>
+
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+  <title>Expand</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</symbol>
+
+  <!-- Feather. MIT License: https://github.com/feathericons/feather/blob/master/LICENSE -->
+<symbol id="svg-external-link" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link">
+  <title id="svg-external-link-title">(external link)</title>
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line>
+</symbol>
+
+  
+    <symbol id="svg-doc" viewBox="0 0 24 24">
+  <title>Document</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file">
+    <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline>
+  </svg>
+</symbol>
+
+    <symbol id="svg-search" viewBox="0 0 24 24">
+  <title>Search</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+    <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+</symbol>
+
+  
+  
+    <!-- Bootstrap Icons. MIT License: https://github.com/twbs/icons/blob/main/LICENSE.md -->
+<symbol id="svg-copy" viewBox="0 0 16 16">
+  <title>Copy</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard" viewBox="0 0 16 16">
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+    <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+  </svg>
+</symbol>
+<symbol id="svg-copied" viewBox="0 0 16 16">
+  <title>Copied</title>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clipboard-check-fill" viewBox="0 0 16 16">
+    <path d="M6.5 0A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3Zm3 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3Z"/>
+    <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1A2.5 2.5 0 0 1 9.5 5h-3A2.5 2.5 0 0 1 4 2.5v-1Zm6.854 7.354-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L7.5 10.793l2.646-2.647a.5.5 0 0 1 .708.708Z"/>
+  </svg>
+</symbol>
+
+  
+</svg>
+
+  
+    <div class="side-bar">
+  <div class="site-header" role="banner">
+    <a href="/" class="site-title lh-tight"><img src="/assets/images/logo.png" width="56">
+<pre> </pre>
+<span class="fs-4">Sener BimTools Docs</span>
+</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Toggle menu" aria-pressed="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  <nav aria-label="Main" id="site-nav" class="site-nav">
+  
+  
+    <ul class="nav-list"><li class="nav-list-item"><button class="nav-list-expander btn-reset" aria-label="toggle items in Common category" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
+      </button><a href="/docs/1Common.html" class="nav-list-link">Common</a><ul class="nav-list"><li class="nav-list-item"><a href="/docs/acc-navigator/" class="nav-list-link">ACC navigator</a></li><li class="nav-list-item"><a href="/docs/cad-to-revit/" class="nav-list-link">Cad to Revit</a></li><li class="nav-list-item"><a href="/docs/change-level/" class="nav-list-link">Change level</a></li><li class="nav-list-item"><a href="/docs/create-along-path/" class="nav-list-link">Create along path</a></li><li class="nav-list-item"><a href="/docs/create-hangers/" class="nav-list-link">Create hangers</a></li><li class="nav-list-item"><a href="/docs/create-print-set/" class="nav-list-link">Create print set</a></li><li class="nav-list-item"><a href="/docs/edit-elements-in-excel/" class="nav-list-link">Edit elements in Excel</a></li><li class="nav-list-item"><a href="/docs/fill-code/" class="nav-list-link">Fill code</a></li><li class="nav-list-item"><a href="/docs/filter-manager/" class="nav-list-link">Filter manager</a></li><li class="nav-list-item"><a href="/docs/find-empty-parameters/" class="nav-list-link">Find empty parameters</a></li><li class="nav-list-item"><a href="/docs/history/" class="nav-list-link">History</a></li><li class="nav-list-item"><a href="/docs/info/" class="nav-list-link">Info</a></li><li class="nav-list-item"><a href="/docs/linkman/" class="nav-list-link">Linkman</a></li><li class="nav-list-item"><a href="/docs/model-audit/" class="nav-list-link">Model audit</a></li><li class="nav-list-item"><a href="/docs/position-check/" class="nav-list-link">Position check</a></li><li class="nav-list-item"><a href="/docs/purge/" class="nav-list-link">Purge</a></li><li class="nav-list-item"><a href="/docs/read-parameters-from-excel/" class="nav-list-link">Read parameters from Excel</a></li><li class="nav-list-item"><a href="/docs/set-project-params/" class="nav-list-link">Set project params</a></li><li class="nav-list-item"><a href="/docs/show-cads/" class="nav-list-link">Show CADs</a></li><li class="nav-list-item"><a href="/docs/sync-space-params/" class="nav-list-link">Sync space params</a></li><li class="nav-list-item"><a href="/docs/tag-elements-on-views/" class="nav-list-link">Tag elements on views</a></li><li class="nav-list-item"><a href="/docs/textomorph/" class="nav-list-link">TextoMorph</a></li><li class="nav-list-item"><a href="/docs/upload-to-acc/" class="nav-list-link">Upload to ACC</a></li><li class="nav-list-item"><a href="/docs/workset-manager/" class="nav-list-link">Workset manager</a></li></ul></li><li class="nav-list-item"><button class="nav-list-expander btn-reset" aria-label="toggle items in MEC category" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
+      </button><a href="/docs/2MEC.html" class="nav-list-link">MEC</a><ul class="nav-list"><li class="nav-list-item"><a href="/docs/assign-equip-to-schematic/" class="nav-list-link">Assign equip to schematic</a></li><li class="nav-list-item"><a href="/docs/assign-spaces-to-equipment/" class="nav-list-link">Assign spaces to equipment</a></li><li class="nav-list-item"><a href="/docs/create-security-devices/" class="nav-list-link">Create Security Devices</a></li><li class="nav-list-item"><a href="/docs/create-dampers/" class="nav-list-link">Create dampers</a></li><li class="nav-list-item"><a href="/docs/pid-linker/" class="nav-list-link">P&ID Linker</a></li><li class="nav-list-item"><a href="/docs/set-ashrae-code/" class="nav-list-link">Set ASHRAE code</a></li><li class="nav-list-item"><a href="/docs/sync-air-flow-to-schematic/" class="nav-list-link">Sync air flow to schematic</a></li><li class="nav-list-item"><a href="/docs/sync-equip-to-schematic/" class="nav-list-link">Sync equip to schematic</a></li><li class="nav-list-item"><a href="/docs/sync-fire-alarm-diagram/" class="nav-list-link">Sync fire alarm diagram</a></li></ul></li><li class="nav-list-item"><button class="nav-list-expander btn-reset" aria-label="toggle items in ELE category" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
+      </button><a href="/docs/3ELE.html" class="nav-list-link">ELE</a><ul class="nav-list"><li class="nav-list-item"><a href="/docs/align-elevations/" class="nav-list-link">Align Elevations</a></li><li class="nav-list-item"><a href="/docs/assign-circuit-to-conduits/" class="nav-list-link">Assign circuit to conduits</a></li><li class="nav-list-item"><a href="/docs/balance-panel-loads/" class="nav-list-link">Balance Panel Loads</a></li><li class="nav-list-item"><a href="/docs/circuit-description/" class="nav-list-link">Circuit description</a></li><li class="nav-list-item"><a href="/docs/cloneshift/" class="nav-list-link">Clone&Shift</a></li><li class="nav-list-item"><a href="/docs/conduit-circuit-sync/" class="nav-list-link">Conduit circuit sync</a></li><li class="nav-list-item"><a href="/docs/convert-lines-to-wires/" class="nav-list-link">Convert lines to wires</a></li><li class="nav-list-item"><a href="/docs/count-sockets/" class="nav-list-link">Count sockets</a></li><li class="nav-list-item"><a href="/docs/create-sockets/" class="nav-list-link">Create sockets</a></li><li class="nav-list-item"><a href="/docs/sync-power-params/" class="nav-list-link">Sync power params</a></li><li class="nav-list-item"><a href="/docs/transfer-lighting-data-to-space/" class="nav-list-link">Transfer Lighting Data To Space</a></li></ul></li><li class="nav-list-item"><button class="nav-list-expander btn-reset" aria-label="toggle items in Misc category" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
+      </button><a href="/docs/4Misc.html" class="nav-list-link">Misc</a><ul class="nav-list"><li class="nav-list-item"><a href="/docs/track-scheme/" class="nav-list-link">Track scheme</a></li></ul></li><li class="nav-list-item"><a href="/articles/autoupdate/" class="nav-list-link">Automatic BIMTools Update</a></li></ul>
+  
+</nav>
+
+
+
+
+  
+  
+    <footer class="site-footer">
+      This site uses <a href="https://github.com/just-the-docs/just-the-docs">Just the Docs</a>, a documentation theme for Jekyll.
+    </footer>
+  
+</div>
+
+  
+  <div class="main" id="top">
+    <div id="main-header" class="main-header">
+  
+    
+
+<div class="search" role="search">
+  <div class="search-input-wrap">
+    <input type="text" id="search-input" class="search-input" tabindex="0" placeholder="Search Sener BimTools Docs" aria-label="Search Sener BimTools Docs" autocomplete="off">
+    <label for="search-input" class="search-label"><svg viewBox="0 0 24 24" class="search-icon"><use xlink:href="#svg-search"></use></svg></label>
+  </div>
+  <div id="search-results" class="search-results"></div>
+</div>
+
+  
+  
+  
+    <nav aria-label="Auxiliary" class="aux-nav">
+  <ul class="aux-nav-list">
+    
+      <li class="aux-nav-list-item">
+        <a href="https://github.com/SnrBim/BimTools/releases" class="site-button"
+          
+          target="_blank" rel="noopener noreferrer"
+          
+        >
+          Downloads
+        </a>
+      </li>
+    
+      <li class="aux-nav-list-item">
+        <a href="toggleTheme" class="site-button"
+          
+          target="_blank" rel="noopener noreferrer"
+          
+        >
+          🌙
+        </a>
+      </li>
+    
+      <li class="aux-nav-list-item">
+        <a href="langEn" class="site-button"
+          
+          target="_blank" rel="noopener noreferrer"
+          
+        >
+          EN
+        </a>
+      </li>
+    
+      <li class="aux-nav-list-item">
+        <a href="langEs" class="site-button"
+          
+          target="_blank" rel="noopener noreferrer"
+          
+        >
+          ES
+        </a>
+      </li>
+    
+  </ul>
+</nav>
+
+  
+</div>
+
+    <div class="main-content-wrap">
+      <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+  <ol class="breadcrumb-nav-list">
+    <li class="breadcrumb-nav-list-item"><a href="/docs/1Common.html">Common</a></li>
+    <li class="breadcrumb-nav-list-item"><span>ACC navigator</span></li>
+  </ol>
+</nav>
+
+
+      <div id="main-content" class="main-content">
+        <main>
+          
+            <div class="ribbon-context ribbon-context--cut-left ribbon-context--cut-right">
+  <div class="ribbon-context-row"><span class="ribbon-btn--ellipsis" aria-hidden="true">…</span>
+    <div class="ribbon-context-group">
+      <div class="ribbon-panel-buttons">
+        <a class="ribbon-btn" href="/docs/fill-code/" title="Fill code"><img src="/docs/fill-code/logo.png" alt="Fill code" title="Fill code" /><span class="ribbon-btn-label">Fill
+Code</span>
+                </a><a class="ribbon-btn" href="/docs/linkman/" title="Linkman"><img src="/docs/linkman/logo.png" alt="Linkman" title="Linkman" /><span class="ribbon-btn-label">Link
+man</span>
+                </a><span class="ribbon-btn ribbon-btn--current" title="ACC navigator"><img src="/docs/acc-navigator/logo.png" alt="ACC navigator" /><span class="ribbon-btn-label">ACC
+nav</span>
+                </span><span class="ribbon-btn ribbon-btn--wip" title="Page under development. Contact the developer for documentation."><img src="/docs/show-cads/logo.png" alt="Show CADs" title="Page under development. Contact the developer for documentation." /><span class="ribbon-btn-label">Show
+CADs</span>
+                </span><span class="ribbon-btn ribbon-btn--wip" title="Page under development. Contact the developer for documentation."><img src="/docs/create-print-set/logo.png" alt="Create print set" title="Page under development. Contact the developer for documentation." /><span class="ribbon-btn-label">Print
+set</span>
+                </span>
+      </div>
+      <div class="ribbon-panel-name">General</div>
+    </div>
+    <span class="ribbon-btn--ellipsis" aria-hidden="true">…</span></div>
+</div>
+<h1 class="no_toc" id="acc-navigator--opening-cloud-models">
+  
+  
+    <a href="#acc-navigator--opening-cloud-models" class="anchor-heading" aria-labelledby="acc-navigator--opening-cloud-models"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> ACC navigator — opening cloud models
+  
+  
+</h1>
+    
+
+<details open="">
+  <summary class="text-delta">
+    Table of contents
+  </summary>
+<ol id="markdown-toc">
+  <li><a href="#demo-video" id="markdown-toc-demo-video">Demo video</a></li>
+  <li><a href="#open-a-model" id="markdown-toc-open-a-model">Open a model</a>    <ol>
+      <li><a href="#automatic-warning-handling" id="markdown-toc-automatic-warning-handling">Automatic warning handling</a></li>
+      <li><a href="#opening-with-workset-options" id="markdown-toc-opening-with-workset-options">Opening with workset options</a></li>
+    </ol>
+  </li>
+  <li><a href="#autodesk-docs-tree" id="markdown-toc-autodesk-docs-tree">Autodesk Docs tree</a>    <ol>
+      <li><a href="#navigation-and-branch-controls" id="markdown-toc-navigation-and-branch-controls">Navigation and branch controls</a></li>
+      <li><a href="#visit-markers" id="markdown-toc-visit-markers">Visit markers</a></li>
+      <li><a href="#context-menu" id="markdown-toc-context-menu">Context menu</a></li>
+    </ol>
+  </li>
+  <li><a href="#right-panel" id="markdown-toc-right-panel">Right panel</a>    <ol>
+      <li><a href="#search" id="markdown-toc-search">Search</a></li>
+      <li><a href="#favorites" id="markdown-toc-favorites">Favorites</a></li>
+      <li><a href="#visit-history" id="markdown-toc-visit-history">Visit history</a></li>
+    </ol>
+  </li>
+  <li><a href="#tree-settings" id="markdown-toc-tree-settings">Tree settings</a></li>
+  <li><a href="#cache" id="markdown-toc-cache">Cache</a></li>
+  <li><a href="#if-data-does-not-load" id="markdown-toc-if-data-does-not-load">If data does not load</a></li>
+</ol>
+
+</details>
+
+<p>The command opens Revit cloud models and automatically handles known warnings that may appear during opening. To find a model, use the Autodesk Docs tree, search loaded data, favorites, or the history of visited folders and opened models.</p>
+<h2 id="demo-video">
+  
+  
+    <a href="#demo-video" class="anchor-heading" aria-labelledby="demo-video"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Demo video
+  
+  
+</h2>
+    
+
+<video autoplay="" muted="" controls="" playsinline="" preload="metadata" width="960" style="max-width: 100%; height: auto;">
+  <source src="https://github.com/SnrBim/BimTools/releases/download/v26.26/demo.mp4" type="video/mp4" />
+  Your browser does not support HTML video. <a href="https://github.com/SnrBim/BimTools/releases/download/v26.26/demo.mp4">Watch the demo video</a>.
+</video>
+
+<p><img src="ui.png" alt="Main window: tree, search, favorites, and history" /></p>
+<h2 id="open-a-model">
+  
+  
+    <a href="#open-a-model" class="anchor-heading" aria-labelledby="open-a-model"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Open a model
+  
+  
+</h2>
+    
+
+<ol>
+  <li>Sign in to Autodesk in Revit and launch <strong>ACC nav</strong> from the BIMTools ribbon.</li>
+  <li>Expand the account, project, and folders in the tree. When you first open a branch, its contents are loaded from Autodesk Docs.</li>
+  <li>Double-click a Revit cloud model. You can also right-click it and select <strong>Open (same as double-click)</strong>.</li>
+  <li>The tree window closes and Revit opens the model.</li>
+</ol>
+
+<p>The command opens only Revit cloud models; other files may appear in the tree, but cannot be opened with this command. Opening cloud models is supported in Revit 2021 and later.</p>
+<h3 id="automatic-warning-handling">
+  
+  
+    <a href="#automatic-warning-handling" class="anchor-heading" aria-labelledby="automatic-warning-handling"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Automatic warning handling
+  
+  
+</h3>
+    
+
+<p>During opening, the command automatically clicks buttons in Revit warnings so they do not interrupt the process.</p>
+
+<p>If a Revit dialog remains open, send its screenshot and the log file to the tool’s author to help add automatic handling for it.</p>
+<h3 id="opening-with-workset-options">
+  
+  
+    <a href="#opening-with-workset-options" class="anchor-heading" aria-labelledby="opening-with-workset-options"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Opening with workset options
+  
+  
+</h3>
+    
+
+<p>Right-click a model and select an option:</p>
+
+<ul>
+  <li><strong>Open (same as double-click)</strong> — open the model with the usual Revit settings, without a workset mode specified by the command.</li>
+  <li><strong>Open with all worksets open</strong> — open all worksets.</li>
+  <li><strong>Open with all worksets closed</strong> — open user-created worksets closed.</li>
+  <li><strong>Open with last viewed worksets</strong> — use the last saved workset state.</li>
+</ul>
+
+<p>Individual worksets cannot be selected in this window.</p>
+
+<p><img src="model-menu.png" alt="Model context menu with opening options" /></p>
+<h2 id="autodesk-docs-tree">
+  
+  
+    <a href="#autodesk-docs-tree" class="anchor-heading" aria-labelledby="autodesk-docs-tree"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Autodesk Docs tree
+  
+  
+</h2>
+    
+
+<p>The left side of the window shows accounts, projects, folders, and files for the current Revit year. Contents are loaded selectively: when you expand a project or folder, the command may also preload its immediate subfolders.</p>
+
+<p>Folder navigation is synchronized with the Revit Home browser. Use the tree for quick navigation and the built-in browser for additional actions not available in ACC navigator.</p>
+
+<ul>
+  <li>Click an account, project, or folder to expand or collapse it. Contents are refreshed when expanded. If it contains a chain of folders with a single nested item, part of the chain may expand automatically.</li>
+  <li>The number after a name shows the number of immediate items found. A faded name with zero means the item had no children when it was last loaded.</li>
+  <li>Hover over an item to see details: its full name, check time, and, when available, visit or file information.</li>
+  <li>The <strong>↻</strong> symbol that appears when hovering over an expanded item refreshes its contents, just as collapsing and expanding it again would. Clicking the year refreshes the account and project list.</li>
+</ul>
+<h3 id="navigation-and-branch-controls">
+  
+  
+    <a href="#navigation-and-branch-controls" class="anchor-heading" aria-labelledby="navigation-and-branch-controls"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Navigation and branch controls
+  
+  
+</h3>
+    
+
+<ul>
+  <li>Drag the tree with the left mouse button; use the wheel to zoom.</li>
+  <li>Double-click the middle mouse button to fit the visible tree in the window.</li>
+  <li>Use the mini-map to see an overview and drag to the desired area.</li>
+  <li><strong>Ctrl + click</strong> or <strong>Shift + click</strong> an account, project, or folder to collapse the branch and all its descendants.</li>
+  <li><strong>Alt + click</strong> or shake an item to isolate its branch. Other branches collapse, while the selected branch keeps its state.</li>
+</ul>
+
+<p>Both actions are also available in the context menu.</p>
+<h3 id="visit-markers">
+  
+  
+    <a href="#visit-markers" class="anchor-heading" aria-labelledby="visit-markers"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Visit markers
+  
+  
+</h3>
+    
+
+<p>The circle next to a folder shows when it was visited; next to a file, when the model was opened:</p>
+
+<ul>
+  <li>green — the last 15 minutes;</li>
+  <li>blue — today, excluding the last 15 minutes;</li>
+  <li>purple — up to 7 days ago;</li>
+  <li>gray — up to 30 days ago;</li>
+  <li>light gray — more than 30 days ago;</li>
+  <li>empty circle — no visit or opening recorded.</li>
+</ul>
+
+<p>Among neighboring folders or files in the same color group, a brighter shade indicates a more recent visit or opening; a paler shade indicates an older one.</p>
+<h3 id="context-menu">
+  
+  
+    <a href="#context-menu" class="anchor-heading" aria-labelledby="context-menu"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Context menu
+  
+  
+</h3>
+    
+
+<p>Right-click an account, project, folder, or file. The menu depends on the selected item.</p>
+
+<ul>
+  <li><strong>View online in web browser</strong> — open the folder in Autodesk Docs in a browser.</li>
+  <li><strong>Copy name</strong> and <strong>Copy path</strong> — copy the original name or Autodesk Docs path.</li>
+  <li><strong>Copy identifiers</strong> — copy available folder or file identifiers; these can help when requesting support.</li>
+  <li><strong>Set alias…</strong> — set a display name. Leave the field empty to remove the alias.</li>
+  <li><strong>Favorite flag color</strong> — mark the item with a colored flag or remove it with <strong>×</strong>.</li>
+</ul>
+
+<p>Aliases and flags are stored locally and do not rename items in Autodesk Docs. The flag color is chosen by the user and is unrelated to the visit marker color.</p>
+
+<p><img src="folder-menu.png" alt="Folder context menu: alias, flag, and branch actions" /></p>
+<h2 id="right-panel">
+  
+  
+    <a href="#right-panel" class="anchor-heading" aria-labelledby="right-panel"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Right panel
+  
+  
+</h2>
+    
+
+<p>Drag the divider between the panel and the tree to change its width. Clicking a search result or list entry shows the item in the tree. To open a model, double-click it in the tree.</p>
+<h3 id="search">
+  
+  
+    <a href="#search" class="anchor-heading" aria-labelledby="search"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Search
+  
+  
+</h3>
+    
+
+<p>Enter part of a name or alias in <strong>Search cached items</strong>. The search uses only data already in the local cache, including previously loaded collapsed branches. It does not search all of Autodesk Docs or load unknown folders automatically.</p>
+
+<p>Hover over a result to highlight its available path in the tree.</p>
+
+<p><img src="search.png" alt="Cache search and highlighted path in the tree" /></p>
+<h3 id="favorites">
+  
+  
+    <a href="#favorites" class="anchor-heading" aria-labelledby="favorites"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Favorites
+  
+  
+</h3>
+    
+
+<p><strong>Favorites</strong> shows items marked with a flag or given an alias.</p>
+<h3 id="visit-history">
+  
+  
+    <a href="#visit-history" class="anchor-heading" aria-labelledby="visit-history"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Visit history
+  
+  
+</h3>
+    
+
+<p><strong>Visit history</strong> shows up to 1,000 recently visited folders and opened models.</p>
+
+<p>Hover over a favorite or history entry to highlight its path in the tree and related folder entries from the same project. <strong>Short names</strong> shortens long names in both sections; hover to see the full name and path.</p>
+<h2 id="tree-settings">
+  
+  
+    <a href="#tree-settings" class="anchor-heading" aria-labelledby="tree-settings"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Tree settings
+  
+  
+</h2>
+    
+
+<p>In <strong>Tree settings</strong>, you can choose a theme, adjust its background, shorten names, hide the mini-map and legend, or clear the cache. Themes with a background image are marked with a dot <strong>•</strong>. <strong>Soft</strong> softens the colors of the two basic themes, light and dark.</p>
+
+<p><img src="settings.png" alt="Tree settings: theme, background, name width, and cache clearing" /></p>
+<h2 id="cache">
+  
+  
+    <a href="#cache" class="anchor-heading" aria-labelledby="cache"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> Cache
+  
+  
+</h2>
+    
+
+<p>The command first shows available local data, which may not reflect the latest changes in Autodesk Docs. Refresh the relevant branch if its contents have changed.</p>
+<h2 id="if-data-does-not-load">
+  
+  
+    <a href="#if-data-does-not-load" class="anchor-heading" aria-labelledby="if-data-does-not-load"><svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg></a> If data does not load
+  
+  
+</h2>
+    
+
+<p>Check whether the data is available in the built-in Autodesk Docs browser in Revit Home.</p>
+
+<ul>
+  <li>If it is not available there either, check your Autodesk sign-in and project access permissions.</li>
+  <li>If it is available in Revit Home but does not load in the tree, contact the developer and attach the log file.</li>
+</ul>
+
+<p>The Revit Home integration is currently experimental and may be unstable.</p>
+
+          
+
+          
+            
+          
+        </main>
+        
+
+  <hr>
+  <footer>
+    
+      <p><a href="#top" id="back-to-top">Back to top</a></p>
+    
+
+    <script src="/assets/js/image-compare.js" defer></script>
+<script>
+
+  function initDocumentFilter() {
+    const checkboxes = document.querySelectorAll('.filter-checkbox');
+    const docList = document.getElementById('doc-list');
+    if (!(docList && checkboxes.length > 0)) return;
+
+    const listItems = docList.getElementsByTagName('li');
+
+    function filterDocs() {
+      const checkedGroups = Array.from(checkboxes)
+        .filter(i => i.checked)
+        .map(i => i.value);
+      for (const item of listItems) {
+        const itemGroup = item.getAttribute('data-group');
+        item.style.display = checkedGroups.length === 0 ||
+                             checkedGroups.includes(itemGroup)
+        ? ''
+        : 'none';
+      }
+    }
+
+    checkboxes.forEach(checkbox => {
+      checkbox.addEventListener('change', filterDocs);
+    });
+
+  }
+
+  function initThemeToggle() {
+    const toggleElem = document.querySelector('a[href*="toggleTheme"]');
+    if (!toggleElem) return;
+
+    function applyTheme(theme) {
+      jtd.setTheme(theme);
+      document.body.classList.toggle('jtd-dark', theme === 'dark');
+      localStorage.setItem('jtd-theme', theme);
+      toggleElem.textContent = theme === 'dark' ? '☀️' : '🌙';
+    }
+
+    toggleElem.addEventListener('click', function(e) {
+      e.preventDefault();
+      const newTheme = jtd.getTheme() === 'dark' ? 'light' : 'dark';
+      applyTheme(newTheme);
+    });
+
+    const savedTheme = localStorage.getItem('jtd-theme');
+    if (savedTheme) {
+      jtd.setTheme(savedTheme);
+    }
+    document.body.classList.toggle('jtd-dark', jtd.getTheme() === 'dark');
+    toggleElem.textContent = jtd.getTheme() === 'dark' ? '☀️' : '🌙';
+  }
+
+  function initLangSwither() {
+    const langEnLink = document.querySelector('a[href*="langEn"]');
+    const langEsLink = document.querySelector('a[href*="langEs"]');
+
+    const languageLinks = [];
+    if (langEnLink) languageLinks.push(langEnLink);
+    if (langEsLink) languageLinks.push(langEsLink);
+
+    if (languageLinks.length === 0) return;
+
+    const defaultLang = 'en'; // Assuming 'en' is the default language
+
+    languageLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        let targetLang;
+        if (this.href.includes('langEn')) {
+          targetLang = 'en';
+        } else if (this.href.includes('langEs')) {
+          targetLang = 'es';
+        }
+
+        if (!targetLang) return; // Do nothing if language is not determined
+
+        let currentPathname = window.location.pathname;
+
+        // Remove existing language prefix if present
+        const langRegex = /^\/(en|es)(\/|$)/; // Only 'en' and 'es'
+        let pathWithoutLang = currentPathname.replace(langRegex, '/');
+
+        // Ensure pathWithoutLang starts with a single slash
+        if (!pathWithoutLang.startsWith('/')) {
+          pathWithoutLang = '/' + pathWithoutLang;
+        }
+
+        let newPathname;
+        if (targetLang === defaultLang) {
+          newPathname = pathWithoutLang;
+        } else {
+          // Add new language prefix
+          newPathname = `/${targetLang}${pathWithoutLang}`;
+        }
+
+        // Handle root path specifically
+        if (pathWithoutLang === '/' && targetLang !== defaultLang) {
+          newPathname = `/${targetLang}/`;
+        } else if (pathWithoutLang === '/' && targetLang === defaultLang) {
+          newPathname = '/';
+        }
+
+        // Construct full URL
+        const newUrl = window.location.origin + newPathname + window.location.search;
+        window.location.href = newUrl;
+      });
+    });
+  }
+
+  function initLocalizedHomeLink() {
+    const siteTitleLink = document.querySelector('a.site-title');
+    if (!siteTitleLink) return;
+
+    siteTitleLink.href = window.location.pathname.startsWith('/es/')
+      ? '/es/'
+      : '/';
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    initDocumentFilter();
+    initThemeToggle();
+    initLangSwither();
+    initLocalizedHomeLink();
+  });
+</script>
+
+
+    
+  </footer>
+
+
+      </div>
+    </div>
+    
+      
+
+<div class="search-overlay"></div>
+
+    
+  </div>
+
+  
+</body>
+</html>
+
