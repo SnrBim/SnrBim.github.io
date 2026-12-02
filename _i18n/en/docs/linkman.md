@@ -33,7 +33,7 @@ During the update, LinkMan automatically confirms selected standard Revit warnin
 
 ![Invalid references warning](invalidRefs.png) ![Extents warning](33km.png)
 
-> The list of handled warnings is incomplete. If an unhandled Revit dialog appears, send its screenshot to the tool author so the warning can be added to the automatic handling.
+> The list of handled warnings is incomplete. If an unhandled Revit dialog appears, send its screenshot and log file to the tool author so the warning can be added to the automatic handling.
 
 ## Viewing and display
 

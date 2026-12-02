@@ -86,6 +86,12 @@ https://acc.autodesk.com/docs/files/projects/22222222-2222-2222-2222-22222222222
 - **Historial:** Los pares de URL se guardan automáticamente en el historial para volver a utilizarlos
 - **Cancelación:** El proceso se puede cancelar con el botón "Cancel" de la barra de progreso. El archivo actual terminará de cargarse, pero los siguientes archivos no se procesarán.
 
+## Gestión de advertencias de Revit
+
+Al abrir archivos, UploadToAcc gestiona automáticamente algunas advertencias de Revit. En particular, si las referencias de las cotas no son válidas, la herramienta puede eliminar cotas para continuar abriendo el archivo. Los diálogos no reconocidos quedan disponibles para que el usuario los revise.
+
+> La lista de advertencias gestionadas no es completa. Si aparece un diálogo de Revit que no se gestiona automáticamente, envía una captura de pantalla y el archivo de registro al autor de la herramienta para añadirlo al procesamiento automático.
+
 ## Solución de problemas
 
 Si se producen errores:
@@ -98,5 +104,6 @@ Si se producen errores:
 
 ## Historial de cambios
 
+- **2026-11-12:** Añadida la gestión automática de algunas advertencias de Revit al abrir archivos.
 - **2026-10-20:** Corregidos los nombres de modelos en ACC que incluían el marcador `_detached` de Revit; ahora se utiliza el nombre del archivo RVT seleccionado.
 

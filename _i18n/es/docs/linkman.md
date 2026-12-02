@@ -33,7 +33,7 @@ Durante la actualización, LinkMan confirma automáticamente determinadas advert
 
 ![Advertencia de referencias no válidas](invalidRefs.png) ![Advertencia de extensiones](33km.png)
 
-> La lista de advertencias gestionadas no es completa. Si aparece un diálogo de Revit que no se gestiona automáticamente, envíe una captura de pantalla al autor de la herramienta para añadirlo al procesamiento automático.
+> La lista de advertencias gestionadas no es completa. Si aparece un diálogo de Revit que no se gestiona automáticamente, envíe una captura de pantalla y el archivo de registro al autor de la herramienta para añadirlo al procesamiento automático.
 
 ## Consulta y visualización
 

@@ -1,3 +1,8 @@
+## [26.26] — 2026-12-01
+*ACC navigator*: Added a new command that opens Revit cloud models and automatically handles known warnings that may appear during opening. To find a model, use the Autodesk Docs tree, search loaded data, favorites, or the history of visited folders and opened models.
+*Link manager* and *Upload to ACC*: Improved automatic handling of Revit warnings during link updates and file opening.
+*Link manager*: resolve relative paths error.
+
 ## [26.25] — 2026-11-04
 *Filter manager*: Added a new tool for the batch creation and modification of view filters using Excel.
 *Create Hangers*: Added wall-mounted supports for rectangular ducts and cable trays. [Demo23.rvt](https://github.com/SnrBim/BimTools/releases/download/v26.25/Demo23.rvt) now contains more families.

@@ -86,6 +86,12 @@ https://acc.autodesk.com/docs/files/projects/22222222-2222-2222-2222-22222222222
 - **History:** URL pairs are automatically saved to history for reuse
 - **Cancellation:** The process can be cancelled with the "Cancel" button in the progress bar. The current file will finish uploading, but subsequent files will not be processed.
 
+## Revit warning handling
+
+When opening files, UploadToAcc automatically handles some Revit warnings. In particular, if dimension references are invalid, the tool may delete dimensions to continue opening the file. Unrecognized dialogs remain available for the user to review.
+
+> The list of handled warnings is incomplete. If an unhandled Revit dialog appears, send its screenshot and log file to the tool author so the warning can be added to the automatic handling.
+
 ## Troubleshooting
 
 If errors occur:
@@ -98,5 +104,6 @@ If errors occur:
 
 ## Work Log
 
+- **2026-11-12:** Added automatic handling of some Revit warnings when opening files.
 - **2026-10-20:** Fixed ACC model names containing Revit's `_detached` marker; uploads now use the selected RVT filename.
 
